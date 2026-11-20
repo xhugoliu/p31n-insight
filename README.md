@@ -10,6 +10,10 @@ P31n Insight 是 [minix-insight](https://github.com/xhugoliu/minix-insight) 的�
 
 ![界面示例，使用合成统计数据](docs/screenshots/dashboard-preview.png)
 
+## 键盘固件
+
+P31n 固件源码和 GitHub Actions 构建入口在独立的固件仓库。默认固件关闭遥测。使用 Insight 前，将 `boards/shields/p31n/p31n.conf` 中的 `CONFIG_P31N_TELEMETRY` 改为 `y`，再构建并刷入生成的 UF2。[P31n 固件与构建说明](https://github.com/xhugoliu/p31n#蓝牙遥测)
+
 ## 构建和运行
 
 需要 macOS 14+、Swift 6+ 和 Apple Command Line Tools 或 Xcode。
@@ -19,8 +23,6 @@ P31n Insight 是 [minix-insight](https://github.com/xhugoliu/minix-insight) 的�
 ./scripts/package_app.sh
 open "dist/P31n Insight.app"
 ```
-
-键盘需运行含遥测模块的固件。固件源码和 UF2 位于 [ZMK-Keyboard](https://github.com/xhugoliu/ZMK-Keyboard/tree/main/modules/p31n-telemetry)，其中 `p31n/p31n.conf` 启用遥测，本地脚本和 GitHub Actions 会包含模块。仓库内 UF2 使用公开占位宏；本地个人宏只用于个人构建，不包含在公开固件中。
 
 首次运行前退出 Telemetry Probe，用蓝牙连接 P31n。菜单栏面板支持暂停/继续、断连自动恢复、按次数/时长切换指标、CSV 导出和定位数据库。遇到蓝牙权限或固件问题时，面板显示对应原因并提供重新连接。
 
