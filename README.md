@@ -2,7 +2,7 @@
 
 # P31n Insight
 
-**简体中文** · [English](#en)
+<p align="center"><a href="#en">English</a></p>
 
 原生 macOS 菜单栏应用，通过蓝牙采集 X.Tips P31n 的物理按键事件，保存到本地 SQLite，展示按键次数、按住时长、热力图、七日趋势和左右手负载。
 
@@ -65,7 +65,7 @@ open "dist/P31n Telemetry Probe.app"
 
 # P31n Insight
 
-[简体中文](#zh) · **English**
+<p align="center"><a href="#zh">简体中文</a></p>
 
 Native macOS menu bar app that collects physical key events from the X.Tips P31n over Bluetooth, stores them in local SQLite, and displays key counts, hold durations, heatmaps, 7-day trends, and left/right hand load.
 
